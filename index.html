@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101b35">
+  <meta name="description" content="Buying and Selling is a Windows point-of-sale and shop management application. Manage sales, products, inventory and customers online or offline.">
+  <title>Buying and Selling — Point of Sale for Your Store</title>
+  <link rel="icon" href="assets/icon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Cairo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="Buying and Selling home"><img src="assets/pos-logo.png" alt="Buying and Selling POS logo"><span>Buying <b>&</b> Selling</span></a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <nav id="mainNav">
+    <a href="#features" data-i18n="navFeatures">Features</a>
+    <a href="#devices" data-i18n="navDevices">Devices</a>
+    <a href="#languages" data-i18n="navLanguages">Languages</a>
+    <a href="#pricing" data-i18n="navPricing">Pricing</a>
+    <a href="#support" data-i18n="navSupport">Support</a>
+  </nav>
+  <div class="header-actions">
+    <label class="language-picker"><span class="sr-only">Website language</span><select id="languageSelect" aria-label="Website language"><option value="en">English</option><option value="es">Español</option><option value="ar">العربية</option></select></label>
+    <a class="button button-small button-dark" href="#pricing" data-i18n="navGet">Get the app</a>
+  </div>
+</header>
+<main>
+  <section class="hero section-wrap" id="home">
+    <div class="hero-copy">
+      <div class="eyebrow"><span class="live-dot"></span><span data-i18n="eyebrow">A simpler way to run your store</span></div>
+      <h1 data-i18n="heroTitle">Your store, <em>under control.</em></h1>
+      <p class="hero-lead" data-i18n="heroLead">A practical point-of-sale and shop management app for everyday retail. Keep sales, products, stock and customers organized — even when the internet is down.</p>
+      <div class="hero-actions"><a class="button button-primary" href="#pricing" data-i18n="heroCta">Explore the launch offer <span>→</span></a><a class="text-link" href="#features" data-i18n="heroSecondary">Discover the features <span>↗</span></a></div>
+      <div class="hero-proof"><div class="proof-item"><strong>Windows</strong><span data-i18n="proofOne">Desktop application</span></div><div class="proof-item"><strong>Online + Offline</strong><span data-i18n="proofTwo">Work with or without internet</span></div><div class="proof-item"><strong>65</strong><span data-i18n="proofThree">Interface language options</span></div></div>
+    </div>
+    <div class="hero-visual"><div class="visual-glow"></div><div class="visual-card"><img src="assets/pos-logo.png" alt="Point-of-sale terminal, receipt printer and barcode scanner"><div class="visual-caption"><span class="caption-icon">▦</span><span><b data-i18n="visualTitle">Built for the checkout counter</b><small data-i18n="visualSub">Sales · Inventory · Store operations</small></span><span class="caption-check">✓</span></div></div><div class="floating-note note-top"><span class="note-icon">↗</span><span><b data-i18n="noteSales">Sales management</b><small data-i18n="noteSalesSub">A clear view of daily activity</small></span></div><div class="floating-note note-bottom"><span class="note-icon note-green">⌁</span><span><b data-i18n="noteOffline">Offline capable</b><small data-i18n="noteOfflineSub">Keep working without internet</small></span></div></div>
+  </section>
+  <section class="trust-strip"><div class="section-wrap trust-inner"><span data-i18n="trustLabel">Designed for independent retailers</span><div><span>RETAIL</span><span>GROCERY</span><span>GENERAL STORES</span><span>SMALL BUSINESS</span></div></div></section>
+  <section class="section-wrap section" id="features">
+    <div class="section-heading"><div class="eyebrow" data-i18n="featuresEyebrow">EVERYDAY STORE TOOLS</div><h2 data-i18n="featuresTitle">The essentials to keep business moving.</h2><p data-i18n="featuresLead">Bring key store operations together in one Windows application.</p></div>
+    <div class="feature-grid">
+      <article class="feature-card"><div class="feature-icon purple">▣</div><h3 data-i18n="f1Title">Point of sale</h3><p data-i18n="f1Text">Create sales, handle checkout and keep a record of transactions.</p></article>
+      <article class="feature-card"><div class="feature-icon blue">▤</div><h3 data-i18n="f2Title">Products & inventory</h3><p data-i18n="f2Text">Organize your product catalogue and monitor stock levels.</p></article>
+      <article class="feature-card"><div class="feature-icon orange">◎</div><h3 data-i18n="f3Title">Customer management</h3><p data-i18n="f3Text">Keep customer information available alongside store activity.</p></article>
+      <article class="feature-card"><div class="feature-icon green">▧</div><h3 data-i18n="f4Title">Transaction history</h3><p data-i18n="f4Text">Review previous transactions and access sales records.</p></article>
+      <article class="feature-card"><div class="feature-icon pink">⌁</div><h3 data-i18n="f5Title">Labels & receipts</h3><p data-i18n="f5Text">Prepare product labels and print customer receipts with compatible devices.</p></article>
+      <article class="feature-card"><div class="feature-icon teal">⚙</div><h3 data-i18n="f6Title">Store settings</h3><p data-i18n="f6Text">Configure application preferences and supported checkout equipment.</p></article>
+    </div>
+  </section>
+  <section class="dark-section" id="devices"><div class="section-wrap devices-layout"><div><div class="eyebrow eyebrow-light" data-i18n="devicesEyebrow">MADE FOR YOUR COUNTER</div><h2 data-i18n="devicesTitle">Works with the tools your store uses.</h2><p data-i18n="devicesLead">Buying and Selling supports common retail peripherals, helping connect your checkout workflow.</p><div class="device-list"><div><span>✓</span><b data-i18n="d1">Thermal receipt printers</b></div><div><span>✓</span><b data-i18n="d2">Barcode scanners</b></div><div><span>✓</span><b data-i18n="d3">Label printers</b></div><div><span>✓</span><b data-i18n="d4">Electronic scales</b></div></div><p class="fineprint" data-i18n="deviceNote">Compatibility can depend on the device model, connection and driver configuration.</p></div><div class="device-showcase">
+  <div class="device-art"><img src="assets/pos-logo.png" alt="Buying and Selling point-of-sale setup"></div>
+  <div class="device-tiles">
+    <article class="device-tile"><span class="device-emoji">🧾</span><b>Receipt printer</b><small>Thermal receipts</small></article>
+    <article class="device-tile"><span class="device-emoji">🏷️</span><b>Label printer</b><small>Product labels</small></article>
+    <article class="device-tile"><span class="device-emoji">▥</span><b>Barcode scanner</b><small>Product scanning</small></article>
+    <article class="device-tile"><span class="device-emoji">⚖</span><b>Electronic scale</b><small>Weighing support</small></article>
+  </div>
+</div></div></section>
+  <section class="section-wrap section language-section" id="languages"><div class="language-copy"><div class="eyebrow" data-i18n="langEyebrow">YOUR LANGUAGE, YOUR WORKFLOW</div><h2 data-i18n="langTitle">A familiar interface for a global audience.</h2><p data-i18n="langLead">The application includes 65 language options. Language selection is made manually in the application.</p><div class="language-stat"><strong>65</strong><span data-i18n="langStat">language options in the app interface</span></div></div><div class="language-panel"><div class="panel-top"><span class="panel-dot"></span><span class="panel-dot"></span><span class="panel-dot"></span><b data-i18n="langPanel">Language options</b></div><div class="language-cloud" id="languageCloud"></div><div class="panel-foot" data-i18n="langFoot">All 65 application language options · names shown in their native form</div></div></section>
+  <section class="pricing-section" id="pricing"><div class="section-wrap pricing-layout"><div><div class="eyebrow eyebrow-light" data-i18n="priceEyebrow">SIMPLE, ONE-TIME PRICING</div><h2 data-i18n="priceTitle">One license. Your store. No monthly subscription.</h2><p data-i18n="priceLead">Get started with the introductory launch price for one Windows computer.</p><ul class="price-points"><li data-i18n="p1">Lifetime license for one device</li><li data-i18n="p2">One-time payment — no monthly subscription</li><li data-i18n="p3">Online and offline operation</li><li data-i18n="p4">65 interface language options</li></ul></div><div class="price-card"><div class="price-label" data-i18n="launchPrice">INTRODUCTORY LAUNCH PRICE</div><div class="price"><span>$</span>99<small>USD</small></div><p data-i18n="oneTime">One-time payment</p><div class="price-divider"></div><div class="license-line"><span>✓</span><span data-i18n="licenseLine">Lifetime license · 1 Windows device</span></div><a class="button button-primary button-wide" href="#activation" data-i18n="priceCta">How to purchase & activate</a><small class="price-note" data-i18n="priceNote">Payment checkout is not connected yet. Purchase instructions will be finalized before launch.</small></div></div></section>
+  <section class="section-wrap section activation-section" id="activation"><div class="section-heading"><div class="eyebrow" data-i18n="activationEyebrow">A CLEAR ACTIVATION PROCESS</div><h2 data-i18n="activationTitle">From installation to activation.</h2><p data-i18n="activationLead">The current license process uses a device ID and a manually generated activation key.</p></div><div class="steps"><article><span>01</span><h3 data-i18n="s1Title">Purchase</h3><p data-i18n="s1Text">Complete your purchase using the payment method announced at launch.</p></article><article><span>02</span><h3 data-i18n="s2Title">Install</h3><p data-i18n="s2Text">Install Buying and Selling on your Windows computer.</p></article><article><span>03</span><h3 data-i18n="s3Title">Send your Device ID</h3><p data-i18n="s3Text">Open the application and send the displayed Device ID to the seller.</p></article><article><span>04</span><h3 data-i18n="s4Title">Activate</h3><p data-i18n="s4Text">Receive your activation key, enter it in the application and start using your license.</p></article></div><div class="notice"><span>i</span><p data-i18n="activationNote">Activation is not automated yet. The Device ID and activation key are handled manually by the seller.</p></div></section>
+  <section class="support-section" id="support"><div class="section-wrap support-inner"><div><div class="eyebrow eyebrow-light" data-i18n="supportEyebrow">NEED MORE INFORMATION?</div><h2 data-i18n="supportTitle">Let’s get your store set up.</h2><p data-i18n="supportLead">For product questions, compatibility details or purchase information, contact the seller.</p></div><div class="support-card"><div class="support-symbol">✉</div><b data-i18n="supportCardTitle">Sales & product enquiries</b><p data-i18n="supportCardText">The official support email or contact channel will be added here before launch. No contact address is published yet.</p><a class="contact-email" href="mailto:buyingandselling.pos@hotmail.com">buyingandselling.pos@hotmail.com</a></div></div></section>
+</main>
+<footer><div class="section-wrap footer-inner"><a class="brand footer-brand" href="#home"><img src="assets/pos-logo.png" alt=""><span>Buying <b>&</b> Selling</span></a><span data-i18n="footerCopy">© 2026 Buying and Selling. All rights reserved.</span><span data-i18n="footerPlatform">Windows desktop software</span></div></footer>
+<script src="script.js"></script>
+</body>
+</html>
