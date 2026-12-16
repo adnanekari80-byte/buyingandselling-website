@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://adnanekari80-byte.github.io/buyingandselling-website/sitemap.xml
