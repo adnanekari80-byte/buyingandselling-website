@@ -79,3 +79,8 @@
         padding: 14px;
     }
 }
+.price-card p.one-time-contrast {
+    color: #000000 !important;
+    background-color: #ffffff !important;
+    opacity: 1 !important;
+}
